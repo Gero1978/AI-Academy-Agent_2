@@ -1,0 +1,5 @@
+{
+  "name": "Zabbix Trigger Architect",
+  "description": "An AI-powered assistant designed to help Zabbix administrators design, write, and troubleshoot trigger expressions with precision.",
+  "requestFramePermissions": []
+}
